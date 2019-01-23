@@ -3,14 +3,14 @@ Ce turoriel a pour but de créer une carte interactive en "2,5D" via les package
 
 ## Sommaire 
 
-1) Contexte
+### 1) Contexte
 * Qu'est ce que mapdeck ? 
 * Qu'est ce que mapbox gl ?
 * Qu'est ce que deck.gl ?
 * Obtenir un token mapbox
 * Carte réalisée pour l'exemple
 
-2) Etape données
+### 2) Etape données
 
 * Télécharger les données
 * Normalisation des données
@@ -18,7 +18,7 @@ Ce turoriel a pour but de créer une carte interactive en "2,5D" via les package
 * Nettoyage des données
 * Jointures des données
 
-3) Etape cartographique
+### 3) Etape cartographique
 
 * Réglages mapbox
 * Réglages mapdeck
