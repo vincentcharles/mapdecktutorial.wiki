@@ -1,5 +1,7 @@
 #  **Tutoriel Mapdeck** 
-Ce turoriel a pour but de créer une carte interactive en "2,5D" via les package [mapdeck](https://github.com/SymbolixAU/mapdeck), [sf](https://github.com/r-spatial/sf) et [tidyverse](https://github.com/tidyverse/tidyverse)
+Ce turoriel a pour but de créer une carte interactive via les package [mapdeck](https://github.com/SymbolixAU/mapdeck), [sf](https://github.com/r-spatial/sf) et [tidyverse](https://github.com/tidyverse/tidyverse)
+
+L'intérêt de ce tutoriel est de passer par les mêmes étapes que l'on peut rencontrer lors d'une création de carte via un SIG (système d'information géographique). 
 
 ## Sommaire 
 
@@ -8,7 +10,7 @@ Ce turoriel a pour but de créer une carte interactive en "2,5D" via les package
 * Qu'est ce que mapbox gl ?
 * Qu'est ce que deck.gl ?
 * Obtenir un token mapbox
-* Carte réalisée pour l'exemple
+* Contexte de la carte
 
 ### 2) Etape données
 
