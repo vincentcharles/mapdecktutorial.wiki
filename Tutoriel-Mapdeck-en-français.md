@@ -1,5 +1,5 @@
 #  **Tutoriel Mapdeck** 
-Ce turoriel a pour but de créer une carte via les package [mapdeck](https://github.com/SymbolixAU/mapdeck), [sf](https://github.com/r-spatial/sf) et [tidyverse](https://github.com/tidyverse/tidyverse)
+Ce turoriel a pour but de créer une carte interactive en "2,5D" via les package [mapdeck](https://github.com/SymbolixAU/mapdeck), [sf](https://github.com/r-spatial/sf) et [tidyverse](https://github.com/tidyverse/tidyverse)
 
 ## Sommaire 
 
