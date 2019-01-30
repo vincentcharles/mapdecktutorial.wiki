@@ -39,3 +39,5 @@ Deck.gl est un framework WebGL conçu pour l'analyse et la visualisation de jeux
 * [http://deck.gl/#/](http://deck.gl/#/)
 
 ### Télécharger les données + token mapbox
+
+Pour utiliser mapdeck il faut obtenir un token (jeton d'accès), disponible [ici](https://docs.mapbox.com/help/how-mapbox-works/access-tokens/).
