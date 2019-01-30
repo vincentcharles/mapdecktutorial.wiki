@@ -27,11 +27,15 @@ L'intérêt de ce tutoriel est de passer par les mêmes étapes que l'on peut re
 
 ### Qu'est ce que mapdeck ? 
 
-Mapdeck est un package R développé par [SymbolixAU](https://github.com/SymbolixAU) qui permet de créer des cartes interactives via les biliothèques JavaScripts Mapbox GL et Deck.GL   
+Mapdeck est un package R développé par [SymbolixAU](https://github.com/SymbolixAU) qui permet de créer des cartes interactives avec effet 3D via les biliothèques JavaScripts Mapbox GL et Deck.GL   
 
 ###  Qu'est ce que mapbox gl ?
 
-###  Qu'est ce que mapdeck gl ?
+Mapbox est une plateforme de cartographie en ligne pour mobile et applications web. 
+[https://www.mapbox.com/about/](https://www.mapbox.com/about/)
+
+
+###  Qu'est ce que deck gl ?
 
 ### Obtenir un token mapbox
 
