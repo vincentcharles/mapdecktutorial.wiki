@@ -9,12 +9,11 @@ L'intérêt de ce tutoriel est de passer par les mêmes étapes que l'on peut re
 * Qu'est ce que mapdeck ? 
 * Qu'est ce que mapbox ?
 * Qu'est ce que deck.gl ?
-* Obtenir un token mapbox
 * Contexte de la carte
 
 ### 2) Etape données
 
-* Télécharger les données
+* Télécharger les données + token mapbox
 * Normalisation des données
 * Reprojection des données
 * Nettoyage des données
@@ -27,21 +26,16 @@ L'intérêt de ce tutoriel est de passer par les mêmes étapes que l'on peut re
 
 ### Qu'est ce que mapdeck ? 
 
-Mapdeck est un package R développé par [SymbolixAU](https://github.com/SymbolixAU) qui permet de créer des cartes interactives avec effet 3D via les biliothèques JavaScripts Mapbox GL et Deck.GL   
+Mapdeck est un package R développé par [SymbolixAU](https://github.com/SymbolixAU) qui permet de créer des cartes interactives avec effet 3D, via les biliothèques JavaScripts Mapbox GL et Deck.GL   
 
 ###  Qu'est ce que mapbox ?
 
 Mapbox est une plateforme de cartographie en ligne pour mobile et applications web. 
 * [https://www.mapbox.com/about/](https://www.mapbox.com/about/)
 
-
 ###  Qu'est ce que deck.gl ?
 
 Deck.gl est un framework WebGL conçu pour l'analyse et la visualisation de jeux de données massifs.
 * [http://deck.gl/#/](http://deck.gl/#/)
 
-### Obtenir un token mapbox
-
-
-
-### Télécharger les données
+### Télécharger les données + token mapbox
