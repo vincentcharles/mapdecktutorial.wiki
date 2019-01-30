@@ -1,4 +1,4 @@
-#  **Tutoriel Mapdeck** 
+#  **Tutoriel Mapdeck** [![Build Status]
 Ce turoriel a pour but de créer une carte interactive via les packages [mapdeck](https://github.com/SymbolixAU/mapdeck), [sf](https://github.com/r-spatial/sf) et [tidyverse](https://github.com/tidyverse/tidyverse).
 
 Le but de ce tutoriel est de passer par les mêmes étapes que l'on peut rencontrer lors d'une création de carte via un SIG (système d'information géographique). C'est pourquoi certaines étapes ne vous seront pas forcement utiles (nettoyage de données, reprojection, jointures). Pour créer une carte rapidement avec mapdeck vous pouvez suivre le [tutoriel officiel](https://github.com/SymbolixAU/mapdeck). 
